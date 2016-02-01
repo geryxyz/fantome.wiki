@@ -7,3 +7,5 @@ Origin of the idea:
 https://youtu.be/xnJtXHdOFgE
 
 [[Cost]]
+
+[[How to's]]
