@@ -11,4 +11,4 @@ MAX9812 Microphone | 400 | [ebay](http://www.ebay.com/sch/i.html?_from=R40&_saca
 Piezzo Passive Loudspeaker | 300 | [ebay](http://www.ebay.com/sch/i.html?_odkw=speaker+i2c+arduino&_sop=15&LH_BIN=1&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xspeaker+passive+arduino.TRS0&_nkw=speaker+passive+arduino&_sacat=0)
 PL9823 RGB led | 2000/10 | [ebay](http://www.ebay.com/itm/10-1000PCS-PL9823-F5-5mm-F8-8mm-Round-RGB-LED-P9823-chipset-Full-color-LED-Chips-/151842150521?var=&hash=item235a7f5879:m:mFoangocuwD8eAyJbwGg_qg)
 nRF24L01 transceiver | 300 | [ebay](http://www.ebay.com/sch/i.html?_odkw=arduino+wireless&_sop=15&LH_BIN=1&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xarduino+wireless+nrf24l.TRS0&_nkw=arduino+wireless+nrf24l&_sacat=0)
-**total:** | 10000 |
+**total:** | 7000 |
